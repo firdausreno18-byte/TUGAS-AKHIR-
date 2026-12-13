@@ -34,6 +34,17 @@ Susunan dari atas ke bawah:
 4. **Produk terbaru**: empat kartu produk berisi foto, nama, dan harga (harga berwarna oranye).
 5. **Footer** (bagian bawah, sama seperti bagian 3).
 
+## 5. Halaman Katalog Produk
+Halaman untuk melihat semua produk, mencari produk, dan menyaring berdasarkan kategori.
+
+Susunan dari atas ke bawah:
+1. **Navbar** (sama seperti bagian 3).
+2. **Judul halaman**: tulisan "Katalog Produk".
+3. **Kolom pencarian**: kotak teks dengan tulisan "Cari produk..." dan tombol oranye "Cari".
+4. **Tombol kategori**: Semua, Joran, Reel, Umpan dan Pelet, Kail, Essen Ikan, Senar dan Aksesori. Kategori yang sedang dipilih berwarna oranye.
+5. **Daftar produk**: kartu-kartu produk tersusun dalam grid (4 kolom di laptop, 2 kolom di HP). Setiap kartu berisi foto, nama, harga berwarna oranye, dan tombol "Lihat Detail".
+6. **Footer** (sama seperti bagian 3).
+
 ## 6. Halaman Detail Produk
 Halaman untuk melihat informasi lengkap satu produk dan menambahkannya ke keranjang.
 
