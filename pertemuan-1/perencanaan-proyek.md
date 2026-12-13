@@ -68,9 +68,10 @@ ANGLER SHOP menyediakan beberapa kategori perlengkapan memancing, yaitu:
 1. HTML
 2. CSS
 3. JavaScript
-4. Node.js
-5. MySQL
-6. Git dan GitHub
+4. Vue (untuk tampilan/frontend)
+5. Hono (untuk backend/API)
+6. Cloudflare (untuk menjalankan dan men-deploy aplikasi)
+7. Git dan GitHub
 
 ## 8. Konsep Desain
 
