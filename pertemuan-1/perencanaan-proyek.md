@@ -70,8 +70,10 @@ ANGLER SHOP menyediakan beberapa kategori perlengkapan memancing, yaitu:
 3. JavaScript
 4. Vue (untuk tampilan/frontend)
 5. Hono (untuk backend/API)
-6. Cloudflare (untuk menjalankan dan men-deploy aplikasi)
-7. Git dan GitHub
+6. Cloudflare Workers (untuk menjalankan backend)
+7. Cloudflare D1 (untuk database)
+8. Cloudflare (untuk menjalankan dan men-deploy aplikasi)
+9. Git dan GitHub (untuk mengelola dan menyimpan kode proyek)
 
 ## 8. Konsep Desain
 

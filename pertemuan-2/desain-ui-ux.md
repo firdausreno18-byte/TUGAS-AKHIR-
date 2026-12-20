@@ -110,4 +110,3 @@ Susunan halaman:
 5. **Formulir tambah/ubah produk**: kolom Nama, Kategori (pilihan), Harga, Stok, Deskripsi, dan Foto, dengan tombol oranye "Simpan".
 
 Catatan: stok yang tinggal sedikit ditandai warna oranye di tabel, dan stok 0 ditandai warna merah.
-
