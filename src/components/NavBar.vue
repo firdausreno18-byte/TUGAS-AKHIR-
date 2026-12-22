@@ -10,7 +10,8 @@
 
     <!-- Daftar menu, belum bisa diklik -->
     <ul class="menu">
-      <li>Beranda</li>
+      <!-- RouterLink pindah halaman tanpa memuat ulang website -->
+<li><RouterLink to="/">Beranda</RouterLink></li>
       <li>Katalog</li>
       <li>Keranjang</li>
     </ul>
@@ -45,5 +46,17 @@
   display: flex;
   gap: 24px; /* jarak antarmenu */
   list-style: none;
+}
+
+/* Warna link putih dan tanpa garis bawah */
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Warna oranye saat kursor di atas link */
+.menu a:hover {
+  color: #ff6a00;
+
 }
 </style>
