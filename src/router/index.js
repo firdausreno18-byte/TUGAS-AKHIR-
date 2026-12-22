@@ -1,7 +1,8 @@
 // Mengambil fungsi pembuat router dari Vue Router
 import { createRouter, createWebHistory } from 'vue-router'
-// Mengambil halaman Beranda
+// Mengambil halaman Beranda dan Katalog
 import HomeView from '../views/HomeView.vue'
+import KatalogView from '../views/KatalogView.vue'
 
 const router = createRouter({
   // Membuat alamat halaman tampil bersih, tanpa tanda #
@@ -10,8 +11,13 @@ const router = createRouter({
   routes: [
     {
       path: '/', // alamat utama website
-      name: 'beranda', // nama panggilan halaman
-      component: HomeView, // halaman yang ditampilkan
+      name: 'beranda',
+      component: HomeView,
+    },
+    {
+      path: '/katalog', // alamat halaman katalog
+      name: 'katalog',
+      component: KatalogView,
     },
   ],
 })

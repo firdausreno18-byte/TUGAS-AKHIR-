@@ -12,7 +12,7 @@
     <ul class="menu">
       <!-- RouterLink pindah halaman tanpa memuat ulang website -->
 <li><RouterLink to="/">Beranda</RouterLink></li>
-      <li>Katalog</li>
+      <li><RouterLink to="/katalog">Katalog</RouterLink></li>
       <li>Keranjang</li>
     </ul>
   </nav>
