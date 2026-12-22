@@ -1,16 +1,31 @@
 <script setup>
-// Mengambil data produk dari file products.js
+// ref menyimpan data yang bisa berubah, computed menghitung ulang otomatis
+import { ref, computed } from 'vue'
 import { products } from '../data/products.js'
+
+// Menyimpan teks yang diketik di kotak pencarian
+const kataKunci = ref('')
+
+// Menyaring produk yang namanya mengandung kata kunci
+const hasil = computed(() =>
+  products.filter((produk) =>
+    // toLowerCase membuat huruf besar dan kecil dianggap sama
+    produk.name.toLowerCase().includes(kataKunci.value.toLowerCase()),
+  ),
+)
 </script>
 
 <template>
   <!-- Wadah halaman katalog -->
   <section class="katalog">
     <h1>Katalog Produk</h1>
-
+<!-- v-model menghubungkan kotak input dengan kataKunci -->
+<input v-model="kataKunci" class="cari" placeholder="Cari produk..." />
+<!-- Muncul kalau tidak ada produk yang cocok -->
+<p v-if="hasil.length === 0">Produk tidak ditemukan.</p>
     <div class="daftar">
       <!-- v-for membuat satu kartu untuk setiap produk -->
-      <div v-for="produk in products" :key="produk.id" class="kartu">
+      <div v-for="produk in hasil" :key="produk.id" class="kartu">
         <h3>{{ produk.name }}</h3>
         <p>{{ produk.category }}</p>
         <!-- toLocaleString memberi titik pemisah ribuan -->
@@ -45,4 +60,17 @@ import { products } from '../data/products.js'
   color: #ff6a00;
   font-weight: bold;
 }
+
+  /* Tampilan kotak pencarian */
+.cari {
+  width: 100%;
+  max-width: 320px;
+  padding: 10px;
+  margin-bottom: 16px;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border: 1px solid #ff6a00; /* garis tepi oranye */
+  border-radius: 8px;
+}
+
 </style>
