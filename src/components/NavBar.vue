@@ -13,7 +13,7 @@
       <!-- RouterLink pindah halaman tanpa memuat ulang website -->
 <li><RouterLink to="/">Beranda</RouterLink></li>
       <li><RouterLink to="/katalog">Katalog</RouterLink></li>
-      <li>Keranjang</li>
+      <li><RouterLink to="/keranjang">Keranjang</RouterLink></li>
     </ul>
   </nav>
 </template>

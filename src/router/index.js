@@ -4,6 +4,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 import KatalogView from '../views/KatalogView.vue'
 import DetailView from '../views/DetailView.vue'
+import KeranjangView from '../views/KeranjangView.vue'
 
 const router = createRouter({
   // Membuat alamat halaman tampil bersih, tanpa tanda #
@@ -12,8 +13,9 @@ const router = createRouter({
   routes: [
     { path: '/', name: 'beranda', component: HomeView },
     { path: '/katalog', name: 'katalog', component: KatalogView },
-    // :id adalah bagian yang berubah sesuai nomor produk
+    // :id berubah sesuai nomor produk
     { path: '/produk/:id', name: 'detail', component: DetailView },
+    { path: '/keranjang', name: 'keranjang', component: KeranjangView },
   ],
 })
 
