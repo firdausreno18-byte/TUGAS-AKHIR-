@@ -17,6 +17,21 @@ function kurang(item) {
     keranjang.splice(keranjang.indexOf(item), 1)
   }
 }
+// Membuat wadah bernama nomorAdmin, isinya nomor WhatsApp
+const nomorAdmin = '62895361345858'
+
+// Menyusun pesan pesanan lalu membuka WhatsApp
+function pesanWhatsApp() {
+  // map mengubah setiap barang menjadi satu baris teks
+  const daftar = keranjang
+    .map((item) => `- ${item.name} x${item.jumlah}`)
+    .join('\n') // \n artinya pindah baris
+
+  const teks = `Halo admin, saya mau pesan:\n${daftar}\nTotal: Rp ${total.value.toLocaleString('id-ID')}`
+
+  // encodeURIComponent membuat teks aman dimasukkan ke alamat web
+  window.open(`https://wa.me/${nomorAdmin}?text=${encodeURIComponent(teks)}`, '_blank')
+}
 </script>
 
 <template>
@@ -37,6 +52,10 @@ function kurang(item) {
     </div>
 
     <h2>Total: Rp {{ total.toLocaleString('id-ID') }}</h2>
+    <!-- Tombol hanya muncul kalau keranjang ada isinya -->
+<button v-if="keranjang.length > 0" class="pesan" @click="pesanWhatsApp">
+  Pesan via WhatsApp
+</button>
   </section>
 </template>
 
@@ -65,4 +84,10 @@ button {
   cursor: pointer;
 }
 h2 { color: #ff6a00; }
+/* Tombol pesan dibuat lebih lebar dari tombol + dan - */
+button.pesan {
+  width: auto;
+  height: auto;
+  padding: 12px 20px;
+}
 </style>
