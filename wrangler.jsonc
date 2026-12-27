@@ -1,0 +1,8 @@
+{
+  // Nama backend di Cloudflare
+  "name": "angler-shop",
+  // File utama backend yang dijalankan
+  "main": "server/index.js",
+  // Tanggal versi aturan Cloudflare yang dipakai
+  "compatibility_date": "2026-12-01"
+}
