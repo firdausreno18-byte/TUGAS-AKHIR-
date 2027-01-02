@@ -1,8 +1,15 @@
 {
-  // Nama backend di Cloudflare
-  "name": "angler-shop",
-  // File utama backend yang dijalankan
-  "main": "server/index.js",
-  // Tanggal versi aturan Cloudflare yang dipakai
-  "compatibility_date": "2026-12-01"
+	// Nama backend di Cloudflare
+	"name": "angler-shop",
+	// File utama backend yang dijalankan
+	"main": "server/index.js",
+	// Tanggal versi aturan Cloudflare yang dipakai
+	"compatibility_date": "2026-12-01",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "angler-shop-db",
+			"database_id": "6b5525dc-e78b-4f09-9386-cf320ac92619"
+		}
+	]
 }
